@@ -1,0 +1,5 @@
+C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\target\release\build\libc/40b86ae25891623c\out\build_script_build.d: C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libc-0.2.191\build.rs
+
+C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\target\release\build\libc/40b86ae25891623c\out\build_script_build.exe: C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libc-0.2.191\build.rs
+
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libc-0.2.191\build.rs:

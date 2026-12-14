@@ -1,0 +1,1 @@
+C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\target\release\libdbtb_core.rlib: C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\assets/app.ico C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\build.rs C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\src\lib.rs C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\src\raider_live.rs

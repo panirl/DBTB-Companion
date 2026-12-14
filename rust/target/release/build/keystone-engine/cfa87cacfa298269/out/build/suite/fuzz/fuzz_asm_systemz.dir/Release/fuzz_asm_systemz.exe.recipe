@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project>
+  <ProjectOutputs>
+    <ProjectOutput>
+      <FullPath>C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\target\release\build\keystone-engine\cfa87cacfa298269\out\build\x64\Release\ZERO_CHECK</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\target\release\build\keystone-engine\cfa87cacfa298269\out\build\suite\fuzz\Release\fuzz_asm_systemz.exe</FullPath>
+    </ProjectOutput>
+  </ProjectOutputs>
+  <ContentFiles />
+  <SatelliteDlls />
+  <NonRecipeFileRefs />
+</Project>
