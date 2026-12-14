@@ -1,7 +1,0 @@
-Name: keystone
-Description: Keystone assembler engine
-Version: 0.9
-libdir=C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/lib
-includedir=C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/include
-Libs: -L${libdir} -lkeystone
-Cflags: -I${includedir}
