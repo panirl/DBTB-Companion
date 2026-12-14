@@ -1,4 +1,4 @@
-# DBTB Companion 2.1.3 — Rust
+# DBTB Companion 2.6.0 — Rust
 
 Primary Windows x64 application (egui) with the `dbtb_core` patch engine, plus the injectable in-game overlay DLL (hudhook 0.9 + Dear ImGui, DirectX 12).
 
