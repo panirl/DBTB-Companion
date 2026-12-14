@@ -50,7 +50,7 @@ use std::path::{Path, PathBuf};
 use std::time::{Duration, Instant};
 
 /// Single version constant for the app title, window and package.
-const APP_VERSION: &str = "2.6.0";
+const APP_VERSION: &str = "2.7.0";
 
 const REGIONS: [(&str, &str); 3] = [
     ("Osaka [JP]", "1.112.102.0"),
@@ -611,6 +611,17 @@ impl Companion {
                 overlay_shared::CMD_TOGGLE_ULTRAWIDE => { let enabled = !self.ultrawide_enabled; self.set_ultrawide(enabled); }
                 overlay_shared::CMD_TOGGLE_FPS => { let enabled = !self.fps_enabled; self.set_fps(enabled); }
                 overlay_shared::CMD_SET_FPS_MODE => self.set_fps_mode(entry.arg_u32),
+                overlay_shared::CMD_APPLY_FPS => {
+                    let mode = entry.arg_u32;
+                    if mode == 120 || mode == 240 {
+                        if self.fps_enabled {
+                            self.set_fps_mode(mode);
+                        } else {
+                            self.fps_mode = mode;
+                            self.set_fps(true);
+                        }
+                    }
+                }
                 overlay_shared::CMD_RAIDER_APPLY => self.overlay_set_raider(true),
                 overlay_shared::CMD_RAIDER_RESTORE => self.overlay_set_raider(false),
                 _ => {}
@@ -853,7 +864,7 @@ impl eframe::App for Companion {
         }
         self.capture_hotkey_event(ctx);
         self.tick();
-        // Header (pinned top panel), status bar + UI-scale slider (pinned
+        // Header (pinned top panel), status bar + UI-scale dropdown (pinned
         // bottom panel) and the groups flowing in 1-3 responsive columns
         // between them: the window is resizable and maximizable, and nothing
         // scrolls at normal zoom.
@@ -878,11 +889,24 @@ impl eframe::App for Companion {
             ui.horizontal(|ui| {
                 ui.label(&self.status);
                 ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-                    let mut zoom = self.prefs.ui_zoom;
-                    if ui.add(egui::Slider::new(&mut zoom, 1.0..=2.0).text("UI scale")).changed() {
-                        self.prefs.ui_zoom = (zoom * 100.0).round() / 100.0;
-                        save_prefs(&self.prefs);
-                    }
+                    // Fixed zoom steps as a dropdown — the slider invited
+                    // values in between that made rows wrap unpredictably.
+                    let zoom = self.prefs.ui_zoom;
+                    egui::ComboBox::from_id_salt("ui-scale")
+                        .selected_text(format!("{}%", (zoom * 100.0).round() as i32))
+                        .width(76.0)
+                        .show_ui(ui, |ui| {
+                            for pct in [100, 125, 150, 175, 200] {
+                                let value = pct as f32 / 100.0;
+                                if ui.selectable_label((zoom - value).abs() < 0.005, format!("{pct}%"))
+                                    .clicked() {
+                                    self.prefs.ui_zoom = value;
+                                    save_prefs(&self.prefs);
+                                }
+                            }
+                        })
+                        .response
+                        .on_hover_text("Zoom the whole interface. Fixed steps keep every row laid out as designed.");
                     if ui.button("💾").on_hover_text("Save preferences.").clicked() { save_prefs(&self.prefs); }
                     ui.label("ℹ").on_hover_text(
                         "Memory patches may be detected or violate game rules; game updates can invalidate signatures.");
@@ -894,8 +918,11 @@ impl eframe::App for Companion {
             let width = ui.available_width();
             // Narrow window: one column with everything. Medium: two balanced
             // columns. Wide: three, so a maximized window shows every group
-            // with room to spare. A column only scrolls if the user zoom
-            // makes its content taller than the window.
+            // with room to spare. `columns` gives each column the full
+            // remaining height and a proper top-down layout — a plain child
+            // inside a horizontal row would inherit the horizontal layout and
+            // flow the groups side by side. A column only scrolls if the user
+            // zoom makes its content taller than the window.
             let columns: &[&[fn(&mut Self, &mut egui::Ui)]] = if width < 700.0 {
                 &[&[Self::group_game, Self::group_compat, Self::group_role,
                     Self::group_region, Self::group_display, Self::group_overlay,
@@ -908,16 +935,14 @@ impl eframe::App for Companion {
                   &[Self::group_role, Self::group_region, Self::group_display],
                   &[Self::group_overlay, Self::group_install]]
             };
-            let col_w = width / columns.len() as f32;
-            ui.horizontal(|ui| {
-                for column in columns {
-                    ui.allocate_ui(egui::vec2(col_w, ui.available_height()), |ui| {
-                        egui::ScrollArea::vertical().auto_shrink([false, false]).show(ui, |ui| {
-                            for group in *column {
-                                group(self, ui);
-                                ui.add_space(6.0);
-                            }
-                        });
+            let num = columns.len();
+            ui.columns(num, |column_uis| {
+                for (column, ui) in columns.iter().zip(column_uis.iter_mut()) {
+                    egui::ScrollArea::vertical().auto_shrink([false, false]).show(ui, |ui| {
+                        for group in *column {
+                            group(self, ui);
+                            ui.add_space(6.0);
+                        }
                     });
                 }
             });
@@ -963,6 +988,7 @@ impl Companion {
     /// Game executable, attach state and auto-attach.
     fn group_game(&mut self, ui: &mut egui::Ui) {
         ui.group(|ui| {
+            ui.set_min_width(ui.available_width());
             ui.heading("🎮 Game").on_hover_text("Select DRAGON BALL THE BREAKERS.exe, start the game, then attach.");
             ui.horizontal_wrapped(|ui| {
                 let exe_response = ui.add(egui::TextEdit::singleline(&mut self.prefs.game_exe)
@@ -1004,6 +1030,7 @@ impl Companion {
     /// Compatibility files check / apply / restore.
     fn group_compat(&mut self, ui: &mut egui::Ui) {
         ui.group(|ui| {
+            ui.set_min_width(ui.available_width());
             ui.heading("🛡 Compatibility files").on_hover_text(
                 "Replaces start_game.exe and EOSSDK-Win64-Shipping.dll with the supplied files; verified backups are made first.");
             ui.horizontal(|ui| {
@@ -1045,6 +1072,7 @@ impl Companion {
     /// Premade role patch indicator and buttons.
     fn group_role(&mut self, ui: &mut egui::Ui) {
         ui.group(|ui| {
+            ui.set_min_width(ui.available_width());
             ui.heading("😈 Premade role patch").on_hover_text(
                 "One-click role declaration for premade queues: Apply declares this member as the Raider while the party queues (session-only memory patch); Restore removes it again. Unpatched members queue as Survivor.");
             ui.add_space(4.0);
@@ -1131,6 +1159,7 @@ impl Companion {
     /// Region / IP selection and apply / undo.
     fn group_region(&mut self, ui: &mut egui::Ui) {
         ui.group(|ui| {
+            ui.set_min_width(ui.available_width());
             ui.heading("🌐 Region / IP").on_hover_text(
                 "Writes the selected server IP into the game process; it does not change your public IP.");
             ui.horizontal(|ui| {
@@ -1180,6 +1209,7 @@ impl Companion {
     fn group_display(&mut self, ui: &mut egui::Ui) {
         ui.add_enabled_ui(self.engine.is_some() && self.compat_applied, |ui| {
             ui.group(|ui| {
+                ui.set_min_width(ui.available_width());
                 ui.heading("🖥 Display").on_hover_text(
                     "Ultrawide 21:9 and FPS unlock; Mode picks 120 or 240.");
                 ui.horizontal(|ui| {
@@ -1200,6 +1230,7 @@ impl Companion {
     /// Overlay enable tick, hotkey, quick status lines and corner.
     fn group_overlay(&mut self, ui: &mut egui::Ui) {
         ui.group(|ui| {
+            ui.set_min_width(ui.available_width());
             ui.heading("👁 Overlay").on_hover_text(
                 "Injected Dear ImGui panel (hudhook 0.9, DX11). Hold the hotkey 1 s to slide in the full panel and free the mouse; tap or hold again to close it. A tap while it is closed shows the 5 s quick status.");
             ui.horizontal(|ui| {
@@ -1274,6 +1305,7 @@ impl Companion {
     /// Update feed, shortcuts, autostart and releases folder.
     fn group_install(&mut self, ui: &mut egui::Ui) {
         ui.group(|ui| {
+            ui.set_min_width(ui.available_width());
             ui.heading("📦 Install & updates").on_hover_text(
                 "Update feed, shortcuts and autostart — all per-user, nothing needs admin rights.");
             ui.horizontal(|ui| {

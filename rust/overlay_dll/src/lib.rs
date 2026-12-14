@@ -42,14 +42,19 @@
 //!   `quick_mask` bits of the shared block.
 //! - The full panel mirrors the app's premade role toggle (declare Raider /
 //!   back to Survivor) and the on-disk checks: compatibility files and Raider
-//!   patch installed state, plus the FPS counter.
+//!   patch installed state, plus the FPS counter. It shows the region the
+//!   game is actually on right now ("Unchanged Region" while your own IP is
+//!   in use) next to the selected one, and an Apply lock button for the FPS
+//!   patch: the mode buttons pick 120/240 (published to the companion right
+//!   away) and Apply queues `CMD_APPLY_FPS`, which enables the patch with
+//!   that mode or re-patches with a new mode while it is already enabled.
 //! - The FPS counter counts **rendered frames**, not present calls: the game
 //!   presents twice per rendered frame through the hooked Present function,
 //!   so presents closer together than `FRAME_MERGE_SECONDS` are merged (the
 //!   old counter reported exactly double what Steam shows).
 //! - The panel buttons queue commands (region prev/next, custom IP, Apply/
-//!   Undo IP, premade role Raider/Survivor, ultrawide, FPS, 120/240) into the
-//!   shared block; the companion executes them with its attached engine. The
+//!   Undo IP, premade role Raider/Survivor, ultrawide, FPS, 120/240, Apply
+//!   lock) into the shared block; the companion executes them with its attached engine. The
 //!   DLL itself never patches the game — all game patches stay in `dbtb_core`.
 //! - Heartbeats: the DLL ejects when the companion's heartbeat is stale for
 //!   3 s; the companion marks the DLL dead after 2 s of silence.
@@ -63,14 +68,14 @@ mod ffi;
 mod overlay_shared;
 
 use overlay_shared::{
-    CmdEntry, OverlayBlock, CMD_APPLY_IP, CMD_QUEUE_LEN, CMD_RAIDER_APPLY, CMD_RAIDER_RESTORE,
-    CMD_REGION_NEXT, CMD_REGION_PREV, CMD_SET_CUSTOM_IP, CMD_SET_FPS_MODE, CMD_TOGGLE_FPS,
-    CMD_TOGGLE_ULTRAWIDE, CMD_UNDO_IP, CORNER_BOTTOM_LEFT, CORNER_BOTTOM_RIGHT, CORNER_TOP_LEFT,
-    CORNER_TOP_RIGHT, MOD_ALT, MOD_CTRL, MOD_SHIFT, QUICK_ALL, QUICK_FPS_COUNTER, QUICK_FPS_MODE,
-    QUICK_LIVE_REGION, QUICK_RAIDER,
+    CmdEntry, OverlayBlock, CMD_APPLY_FPS, CMD_APPLY_IP, CMD_QUEUE_LEN, CMD_RAIDER_APPLY,
+    CMD_RAIDER_RESTORE, CMD_REGION_NEXT, CMD_REGION_PREV, CMD_SET_CUSTOM_IP, CMD_SET_FPS_MODE,
+    CMD_TOGGLE_FPS, CMD_TOGGLE_ULTRAWIDE, CMD_UNDO_IP, CORNER_BOTTOM_LEFT, CORNER_BOTTOM_RIGHT,
+    CORNER_TOP_LEFT, CORNER_TOP_RIGHT, MOD_ALT, MOD_CTRL, MOD_SHIFT, QUICK_ALL,
+    QUICK_FPS_COUNTER, QUICK_FPS_MODE, QUICK_LIVE_REGION, QUICK_RAIDER,
 };
 
-const DLL_VERSION: &str = "2.6.0";
+const DLL_VERSION: &str = "2.7.0";
 /// Seconds the hotkey must be held before the full panel opens.
 const HOLD_SECONDS: f32 = 1.0;
 /// Presents closer together than this belong to the same rendered frame: the
@@ -164,6 +169,8 @@ enum Action {
     ToggleUltrawide,
     ToggleFps,
     SetFpsMode(u32),
+    /// Apply the FPS lock with the panel's selected mode.
+    ApplyFps(u32),
 }
 
 pub struct OverlayLoop {
@@ -192,6 +199,9 @@ pub struct OverlayLoop {
     fps_wall_secs: f32,
     fps: u32,
     custom_ip_buf: String,
+    /// FPS mode picked in the panel (the `*` marker and Apply lock use it);
+    /// synced from the app's published mode when the panel opens.
+    fps_sel: u32,
 }
 
 // The loop object is owned by hudhook's pipeline on the game's render thread;
@@ -238,6 +248,7 @@ impl OverlayLoop {
             fps_wall_secs: 0.0,
             fps: 0,
             custom_ip_buf: String::new(),
+            fps_sel: 120,
         }
     }
 
@@ -319,6 +330,7 @@ impl OverlayLoop {
     fn open_full(&mut self) {
         self.phase = Phase::Full { t: 0.0 };
         self.custom_ip_buf = self.mirror.custom_ip.clone();
+        self.fps_sel = self.mirror.fps_mode;
         // The mouse is now ours: clear any clip the game took before the
         // panel opened (the clip detour only neutralizes the game's *new*
         // clip calls).
@@ -514,13 +526,14 @@ impl OverlayLoop {
         let _guard = ui.push_style_var(StyleVar::Alpha(alpha));
         let region_text = self.mirror.region_text.clone();
         let region_index = self.mirror.region_index;
+        let live_text = self.mirror.live_text.clone();
         let attached = self.mirror.attached;
         let lock = self.mirror.lock_enabled;
         let raider_role = self.mirror.raider_role;
         let compat_installed = self.mirror.compat_installed;
         let ultrawide = self.mirror.ultrawide_enabled;
         let fps = self.mirror.fps_enabled;
-        let fps_mode = self.mirror.fps_mode;
+        let mut fps_sel = self.fps_sel;
         let measured_fps = self.fps;
         let hotkey = hotkey_label(self.mirror.hotkey_vk, self.mirror.hotkey_mods);
         let mut open = true;
@@ -538,7 +551,15 @@ impl OverlayLoop {
             .position_pivot(pivot)
             .opened(&mut open)
             .build(|| {
-                ui.text(format!("Region: {region_text}"));
+                ui.text(format!("Region (selected): {region_text}"));
+                // The region the game is actually on: the companion publishes
+                // it as "Unchanged Region" while the player's own IP is in
+                // use, so the unchanged case reads as itself.
+                ui.text(if attached {
+                    format!("Current region: {live_text}")
+                } else {
+                    "Current region: unknown — companion not attached".to_string()
+                });
                 if region_index == 3 {
                     let ip_changed = ui.input_text("Custom IPv4", &mut ip_buf).build();
                     if ip_changed {
@@ -567,12 +588,25 @@ impl OverlayLoop {
                 }
                 ui.text("Mode:");
                 ui.same_line();
-                if ui.button(if fps_mode == 120 { "120 *" } else { "120" }) && fps_mode != 120 {
-                    actions.push(Action::SetFpsMode(120));
+                if ui.button(if fps_sel == 120 { "120 *" } else { "120" }) {
+                    if fps_sel != 120 {
+                        fps_sel = 120;
+                        actions.push(Action::SetFpsMode(120));
+                    }
                 }
                 ui.same_line();
-                if ui.button(if fps_mode == 240 { "240 *" } else { "240" }) && fps_mode != 240 {
-                    actions.push(Action::SetFpsMode(240));
+                if ui.button(if fps_sel == 240 { "240 *" } else { "240" }) {
+                    if fps_sel != 240 {
+                        fps_sel = 240;
+                        actions.push(Action::SetFpsMode(240));
+                    }
+                }
+                ui.same_line();
+                // The explicit application step: enables the patch with the
+                // selected mode (or re-patches with a new mode while it is
+                // already enabled).
+                if ui.button(if fps { "Reapply lock" } else { "Apply lock" }) {
+                    actions.push(Action::ApplyFps(fps_sel));
                 }
                 ui.separator();
                 // Premade role: the same toggle as the app's Premade role
@@ -590,11 +624,12 @@ impl OverlayLoop {
                 ));
                 ui.text(format!("FPS: {measured_fps}"));
                 if !attached {
-                    ui.text("The companion is not attached; Apply/Undo will do nothing.");
+                    ui.text("The companion is not attached; Apply/Undo and patch changes will do nothing.");
                 }
                 ui.text(format!("Hotkey {hotkey}: tap or hold it again to close the panel"));
             });
         self.custom_ip_buf = ip_buf;
+        self.fps_sel = fps_sel;
         if !open {
             // The X button was clicked: close like the hotkey tap would.
             self.close_full();
@@ -612,6 +647,7 @@ impl OverlayLoop {
                 Action::ToggleUltrawide => self.send_cmd(CMD_TOGGLE_ULTRAWIDE, 0, ""),
                 Action::ToggleFps => self.send_cmd(CMD_TOGGLE_FPS, 0, ""),
                 Action::SetFpsMode(mode) => self.send_cmd(CMD_SET_FPS_MODE, mode, ""),
+                Action::ApplyFps(mode) => self.send_cmd(CMD_APPLY_FPS, mode, ""),
             }
         }
     }

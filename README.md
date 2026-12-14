@@ -1,11 +1,11 @@
-# DBTB Companion 2.6.0
+# DBTB Companion 2.7.0
 
-A Windows x64 desktop companion for Dragon Ball: The Breakers, reconstructed from the supplied `DBTB-Improvements-1.2.0-xFPSUltrawide.CT` table and the earlier Python conversion. It restores the original region/IP, IP-lock, ultrawide, and FPS controls, plus the premade Raider patch and a hudhook-based in-game overlay panel.
+A Windows x64 desktop companion for Dragon Ball: The Breakers, coded in Rust, reconstructed from the supplied `DBTB-Improvements-1.2.0-xFPSUltrawide.CT` table and the earlier Python conversion. It restores the original region/IP, IP-lock, ultrawide, and FPS controls, plus the premade Raider patch and a hudhook-based in-game overlay panel.
 
 ## Features
 
 - **Compatibility files:** mandatory `start_game.exe` + `EOSSDK-Win64-Shipping.dll` replacement with verified backups and one-click restoration; all other features stay disabled until both files are applied. Apply and restore are blocked while the game is running; the **Check** button is a read-only inspection of the two files on disk and always works while a game executable is selected.
-- **Region/IP:** Osaka [JP] (`1.112.102.0`), Atlanta [NA] (`68.1.5.211`), France [EU] (`1.179.112.136`), and custom IPv4. The app reads the IP the game is actually on and shows it live; anything that is not a known region or one you applied yourself is your own IP and shows as **"Unchanged Region"** (your IP is never displayed). **Apply IP** writes the selected IP and enables the region lock automatically; **Undo region** restores the game's original IP, verifies it and returns the label to "Unchanged Region".
+- **Region/IP:** Osaka [JP], Atlanta [NA], France [EU], and custom IPv4. The app reads the IP the game is actually on and shows it live; anything that is not a known region or one you applied yourself is your own IP and shows as **"Unchanged Region"** (your IP is never displayed). **Apply IP** writes the selected IP and enables the region lock automatically; **Undo region** restores the game's original IP, verifies it and returns the label to "Unchanged Region".
 - **Ultrawide:** the four original xgcore.dll aspect-ratio / camera hooks from the CT table. Enabling, disabling, or changing them pokes the game window with a `WM_SIZE` pair so the engine applies the change immediately.
 - **FPS:** the two original FPS/input-buffer hooks and the CT table's 120 / 240 multiplier choices. Enabling, disabling, or switching the mode applies immediately through the same `WM_SIZE` poke.
 - **In-game overlay (hudhook 0.9 + Dear ImGui):** `dbtb_overlay.dll` is injected into the running game (on click via **Inject overlay**, or automatically with **Auto-inject on attach**) and draws a Dear ImGui panel inside the game's own DirectX 11 frames. Bind a hotkey in the Overlay group (key + Ctrl/Shift/Alt, or **Assign key**), and pick which screen corner the panel slides out of. **Hold the hotkey 1 second** and the full panel slides in from that corner, frees the mouse and draws its own cursor so you can control region/IP, the display patches and the premade role toggle; **tap the hotkey again** (or click the panel's X) and it slides back out and the mouse relocks to the game. **Tap the hotkey** (shorter than 1 second) at any time and a quick status banner — live region + premade role — slides in for 5 seconds, then slides out. The panel executes region/IP, premade role and ultrawide/FPS changes through the companion; it applies no game patches itself.
@@ -47,7 +47,7 @@ All builds target Windows 10/11 x64. No precompiled Windows executable is includ
 3. Start the game and wait for the main menu, then click **Attach**.
 4. Select a region and click **Apply IP** (the region lock turns on with it); click **Undo region** to return to your own region ("Unchanged Region").
 5. Enable **21:9** or **FPS** as needed.
-6. In the **Overlay** group, click **Inject overlay** (or enable **Auto-inject on attach**), bind a hotkey, pick a corner, and use it in game: hold the hotkey 1 s for the full panel, tap it for the quick status, tap again to close.
+6. In the **Overlay** group, click **Enable overlay**, bind a hotkey, pick a corner, and use it in game: hold the hotkey 1 s for the full panel, tap it for the quick status, tap again to close.
 
 The application restores installed code hooks on detach and during shutdown. Always close the companion (or press Detach) before closing the game when practical.
 

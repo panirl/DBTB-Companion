@@ -77,6 +77,11 @@ pub const CMD_SET_FPS_MODE: u32 = 8;
 pub const CMD_RAIDER_APPLY: u32 = 9;
 /// Undo the premade role patch: back to the unpatched Survivor default.
 pub const CMD_RAIDER_RESTORE: u32 = 10;
+/// Apply the FPS lock with `arg_u32` as the mode (120 or 240): re-patches
+/// with the new multiplier when the patch is already enabled, enables it
+/// otherwise. Additive command — old apps without it simply ignore it, so
+/// the layout version stays at 3 (the struct itself is unchanged).
+pub const CMD_APPLY_FPS: u32 = 11;
 
 /// Hotkey modifier bits published by the app, read by the DLL.
 pub const MOD_CTRL: u32 = 1;

@@ -1,6 +1,6 @@
 [package]
 name = "dbtb-overlay-dll"
-version = "2.6.0"
+version = "2.7.0"
 edition = "2021"
 description = "In-game Dear ImGui overlay for DBTB Companion, hooked through hudhook 0.9."
 
