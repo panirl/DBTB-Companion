@@ -1,0 +1,20 @@
+# Build outputs (recreated by rust\BUILD_WINDOWS.bat / BUILD_RELEASE.bat)
+rust/target/
+rust/release/
+rust/overlay_dll/target/
+dist/
+installer/
+scripts/
+*.pdb
+*.exp
+*.lib
+
+# OS / editor noise
+*.tmp
+Thumbs.db
+.DS_Store
+BUILD_RELEASE.bat
+COMMIT_RELEASE.BAT
+GITHUB_SETUP.md
+.Rhistory
+publish_release.bat
