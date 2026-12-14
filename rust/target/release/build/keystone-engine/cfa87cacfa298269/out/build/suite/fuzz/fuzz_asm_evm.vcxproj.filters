@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\keystone-engine-0.1.0\keystone\suite\fuzz\onefile.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\keystone-engine-0.1.0\keystone\suite\fuzz\fuzz_asm_evm.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\keystone-engine-0.1.0\keystone\suite\fuzz\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{2C620B0A-5461-3FE1-8D99-0349F9613DB0}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

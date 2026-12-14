@@ -1,0 +1,565 @@
+CMAKE_TOOLCHAIN_FILE_x86_64-pc-windows-msvc = None
+CMAKE_TOOLCHAIN_FILE_x86_64_pc_windows_msvc = None
+HOST_CMAKE_TOOLCHAIN_FILE = None
+CMAKE_TOOLCHAIN_FILE = None
+CMAKE_GENERATOR_x86_64-pc-windows-msvc = None
+CMAKE_GENERATOR_x86_64_pc_windows_msvc = None
+HOST_CMAKE_GENERATOR = None
+CMAKE_GENERATOR = Some("Visual Studio 17 2022")
+CMAKE_PREFIX_PATH_x86_64-pc-windows-msvc = None
+CMAKE_PREFIX_PATH_x86_64_pc_windows_msvc = None
+HOST_CMAKE_PREFIX_PATH = None
+CMAKE_PREFIX_PATH = None
+CMAKE_x86_64-pc-windows-msvc = None
+CMAKE_x86_64_pc_windows_msvc = None
+HOST_CMAKE = None
+CMAKE = None
+-- The C compiler identification is MSVC 19.44.35228.0
+-- The CXX compiler identification is MSVC 19.44.35228.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- The ASM compiler identification is MSVC
+-- Found assembler: C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe
+-- Looking for dirent.h
+-- Looking for dirent.h - not found
+-- Looking for dlfcn.h
+-- Looking for dlfcn.h - not found
+-- Looking for errno.h
+-- Looking for errno.h - found
+-- Looking for execinfo.h
+-- Looking for execinfo.h - not found
+-- Looking for fcntl.h
+-- Looking for fcntl.h - found
+-- Looking for inttypes.h
+-- Looking for inttypes.h - found
+-- Looking for limits.h
+-- Looking for limits.h - found
+-- Looking for link.h
+-- Looking for link.h - not found
+-- Looking for malloc.h
+-- Looking for malloc.h - found
+-- Looking for malloc/malloc.h
+-- Looking for malloc/malloc.h - not found
+-- Looking for ndir.h
+-- Looking for ndir.h - not found
+-- Looking for signal.h
+-- Looking for signal.h - found
+-- Looking for stdint.h
+-- Looking for stdint.h - found
+-- Looking for sys/dir.h
+-- Looking for sys/dir.h - not found
+-- Looking for sys/ioctl.h
+-- Looking for sys/ioctl.h - not found
+-- Looking for sys/mman.h
+-- Looking for sys/mman.h - not found
+-- Looking for sys/ndir.h
+-- Looking for sys/ndir.h - not found
+-- Looking for sys/param.h
+-- Looking for sys/param.h - not found
+-- Looking for sys/resource.h
+-- Looking for sys/resource.h - not found
+-- Looking for sys/stat.h
+-- Looking for sys/stat.h - found
+-- Looking for sys/time.h
+-- Looking for sys/time.h - not found
+-- Looking for sys/uio.h
+-- Looking for sys/uio.h - not found
+-- Looking for termios.h
+-- Looking for termios.h - not found
+-- Looking for unistd.h
+-- Looking for unistd.h - not found
+-- Looking for utime.h
+-- Looking for utime.h - not found
+-- Looking for zlib.h
+-- Looking for zlib.h - not found
+-- Looking for fenv.h
+-- Looking for fenv.h - found
+-- Looking for FE_ALL_EXCEPT
+-- Looking for FE_ALL_EXCEPT - found
+-- Looking for FE_INEXACT
+-- Looking for FE_INEXACT - found
+-- Looking for mach/mach.h
+-- Looking for mach/mach.h - not found
+-- Looking for mach-o/dyld.h
+-- Looking for mach-o/dyld.h - not found
+-- Looking for histedit.h
+-- Looking for histedit.h - not found
+-- Performing Test HAVE_CXXABI_H
+-- Performing Test HAVE_CXXABI_H - Failed
+-- Looking for arc4random
+-- Looking for arc4random - not found
+-- Looking for backtrace
+-- Looking for backtrace - not found
+-- Looking for getpagesize
+-- Looking for getpagesize - not found
+-- Looking for getrusage
+-- Looking for getrusage - not found
+-- Looking for setrlimit
+-- Looking for setrlimit - not found
+-- Looking for isatty
+-- Looking for isatty - not found
+-- Looking for futimens
+-- Looking for futimens - not found
+-- Looking for futimes
+-- Looking for futimes - not found
+-- Looking for mallctl
+-- Looking for mallctl - not found
+-- Looking for mallinfo
+-- Looking for mallinfo - not found
+-- Looking for malloc_zone_statistics
+-- Looking for malloc_zone_statistics - not found
+-- Looking for mkdtemp
+-- Looking for mkdtemp - not found
+-- Looking for mkstemp
+-- Looking for mkstemp - not found
+-- Looking for mktemp
+-- Looking for mktemp - not found
+-- Looking for closedir
+-- Looking for closedir - not found
+-- Looking for opendir
+-- Looking for opendir - not found
+-- Looking for readdir
+-- Looking for readdir - not found
+-- Looking for getcwd
+-- Looking for getcwd - not found
+-- Looking for gettimeofday
+-- Looking for gettimeofday - not found
+-- Looking for getrlimit
+-- Looking for getrlimit - not found
+-- Looking for posix_spawn
+-- Looking for posix_spawn - not found
+-- Looking for pread
+-- Looking for pread - not found
+-- Looking for realpath
+-- Looking for realpath - not found
+-- Looking for sbrk
+-- Looking for sbrk - not found
+-- Looking for srand48
+-- Looking for srand48 - not found
+-- Looking for strtoll
+-- Looking for strtoll - found
+-- Looking for strtoq
+-- Looking for strtoq - not found
+-- Looking for strerror
+-- Looking for strerror - found
+-- Looking for strerror_r
+-- Looking for strerror_r - not found
+-- Looking for strerror_s
+-- Looking for strerror_s - found
+-- Looking for setenv
+-- Looking for setenv - not found
+-- Looking for _chsize_s
+-- Looking for _chsize_s - found
+-- Looking for _alloca
+-- Looking for _alloca - not found
+-- Looking for __alloca
+-- Looking for __alloca - not found
+-- Looking for __chkstk
+-- Looking for __chkstk - found
+-- Looking for __chkstk_ms
+-- Looking for __chkstk_ms - not found
+-- Looking for ___chkstk
+-- Looking for ___chkstk - not found
+-- Looking for ___chkstk_ms
+-- Looking for ___chkstk_ms - not found
+-- Looking for __ashldi3
+-- Looking for __ashldi3 - not found
+-- Looking for __ashrdi3
+-- Looking for __ashrdi3 - not found
+-- Looking for __divdi3
+-- Looking for __divdi3 - not found
+-- Looking for __fixdfdi
+-- Looking for __fixdfdi - not found
+-- Looking for __fixsfdi
+-- Looking for __fixsfdi - not found
+-- Looking for __floatdidf
+-- Looking for __floatdidf - not found
+-- Looking for __lshrdi3
+-- Looking for __lshrdi3 - not found
+-- Looking for __moddi3
+-- Looking for __moddi3 - not found
+-- Looking for __udivdi3
+-- Looking for __udivdi3 - not found
+-- Looking for __umoddi3
+-- Looking for __umoddi3 - not found
+-- Looking for __main
+-- Looking for __main - not found
+-- Looking for __cmpdi2
+-- Looking for __cmpdi2 - not found
+-- Looking for __GLIBC__
+-- Looking for __GLIBC__ - not found
+-- Performing Test HAVE_INT64_T
+-- Performing Test HAVE_INT64_T - Success
+-- Performing Test HAVE_UINT64_T
+-- Performing Test HAVE_UINT64_T - Success
+-- Performing Test HAVE_U_INT64_T
+-- Performing Test HAVE_U_INT64_T - Failed
+-- Performing Test LLVM_HAS_ATOMICS
+-- Performing Test LLVM_HAS_ATOMICS - Success
+-- Performing Test SUPPORTS_NO_VARIADIC_MACROS_FLAG
+-- Performing Test SUPPORTS_NO_VARIADIC_MACROS_FLAG - Failed
+-- Target triple: x86_64-pc-win32
+-- Native target architecture is X86
+-- Performing Test HAVE_ELMCB_PCSTR
+-- Performing Test HAVE_ELMCB_PCSTR - Success
+-- Threads enabled.
+-- Using Debug VC++ CRT: MTd
+-- Using Release VC++ CRT: MT
+-- Using MinSizeRel VC++ CRT: MD
+-- Using RelWithDebInfo VC++ CRT: MT
+-- Using Release VC++ CRT: MT
+-- Performing Test SUPPORTS_SIZED_DEALLOC
+-- Performing Test SUPPORTS_SIZED_DEALLOC - Success
+-- Found PythonInterp: C:/Python314/python.exe (found version "3.14.5")
+-- Constructing LLVMBuild project information
+-- Targeting AArch64
+-- Targeting ARM
+-- Targeting Hexagon
+-- Targeting Mips
+-- Targeting PowerPC
+-- Targeting Sparc
+-- Targeting SystemZ
+-- Targeting X86
+-- Could NOT find PkgConfig (missing: PKG_CONFIG_EXECUTABLE) 
+-- Configuring done (106.8s)
+-- Generating done (0.5s)
+-- Build files have been written to: C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build
+MSBuild version 17.14.40+3e7442088 for .NET Framework
+
+  1>Checking Build System
+  Building Custom Rule C:/Users/Administrator/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/keystone-engine-0.1.0/keystone/llvm/keystone/CMakeLists.txt
+  ConstantPools.cpp
+  ELFObjectWriter.cpp
+  MCAsmBackend.cpp
+  MCAsmInfo.cpp
+  MCAsmInfoCOFF.cpp
+  MCAsmInfoDarwin.cpp
+  MCAsmInfoELF.cpp
+  MCAssembler.cpp
+  MCCodeEmitter.cpp
+  MCContext.cpp
+  MCELFObjectTargetWriter.cpp
+  MCELFStreamer.cpp
+  MCExpr.cpp
+  MCFragment.cpp
+  MCInst.cpp
+  MCInstrDesc.cpp
+  MCLabel.cpp
+  MCObjectFileInfo.cpp
+  MCObjectStreamer.cpp
+  MCObjectWriter.cpp
+  AsmLexer.cpp
+  AsmParser.cpp
+  COFFAsmParser.cpp
+  DarwinAsmParser.cpp
+  ELFAsmParser.cpp
+  MCAsmLexer.cpp
+  MCAsmParser.cpp
+  MCAsmParserExtension.cpp
+  MCTargetAsmParser.cpp
+  MCRegisterInfo.cpp
+  MCSection.cpp
+  MCSectionCOFF.cpp
+  MCSectionELF.cpp
+  MCSectionMachO.cpp
+  MCStreamer.cpp
+  MCSubtargetInfo.cpp
+  MCSymbol.cpp
+  MCSymbolELF.cpp
+  MCTargetOptions.cpp
+  MCValue.cpp
+  StringTableBuilder.cpp
+  SubtargetFeature.cpp
+  APFloat.cpp
+  APInt.cpp
+  APSInt.cpp
+  ARMBuildAttrs.cpp
+  ErrorHandling.cpp
+  Hashing.cpp
+  IntEqClasses.cpp
+  LEB128.cpp
+  Memory.cpp
+  MemoryBuffer.cpp
+  Path.cpp
+  Regex.cpp
+  ScaledNumber.cpp
+  SmallPtrSet.cpp
+  SmallVector.cpp
+  SourceMgr.cpp
+  StringExtras.cpp
+  StringMap.cpp
+  StringPool.cpp
+  StringRef.cpp
+  StringSaver.cpp
+  TargetParser.cpp
+  TargetRegistry.cpp
+  Triple.cpp
+  Twine.cpp
+  raw_ostream.cpp
+  AArch64AsmParser.cpp
+  AArch64AsmBackend.cpp
+  AArch64ELFObjectWriter.cpp
+  AArch64MCAsmInfo.cpp
+  AArch64MCCodeEmitter.cpp
+  AArch64MCExpr.cpp
+  AArch64MCTargetDesc.cpp
+  AArch64TargetStreamer.cpp
+  AArch64TargetInfo.cpp
+  AArch64BaseInfo.cpp
+  ARMAsmParser.cpp
+  ARMAsmBackend.cpp
+  ARMELFObjectWriter.cpp
+  ARMMCAsmInfo.cpp
+  ARMMCCodeEmitter.cpp
+  ARMMCExpr.cpp
+  ARMMCTargetDesc.cpp
+  ARMTargetStreamer.cpp
+  ARMTargetInfo.cpp
+  HexagonAsmParser.cpp
+  HexagonAsmBackend.cpp
+  HexagonELFObjectWriter.cpp
+  HexagonMCAsmInfo.cpp
+  HexagonMCChecker.cpp
+  HexagonMCCodeEmitter.cpp
+  HexagonMCCompound.cpp
+  HexagonMCDuplexInfo.cpp
+  HexagonMCExpr.cpp
+  HexagonMCInstrInfo.cpp
+  HexagonMCShuffler.cpp
+  HexagonMCTargetDesc.cpp
+  HexagonShuffler.cpp
+  HexagonTargetInfo.cpp
+  MipsAsmParser.cpp
+  MipsABIInfo.cpp
+  MipsAsmBackend.cpp
+  MipsELFObjectWriter.cpp
+  MipsMCAsmInfo.cpp
+  MipsMCCodeEmitter.cpp
+  MipsMCExpr.cpp
+  MipsMCTargetDesc.cpp
+  MipsTargetInfo.cpp
+  PPCAsmParser.cpp
+  PPCAsmBackend.cpp
+  PPCELFObjectWriter.cpp
+  PPCMCAsmInfo.cpp
+  PPCMCCodeEmitter.cpp
+  PPCMCExpr.cpp
+  PPCMCTargetDesc.cpp
+  PPCPredicates.cpp
+  PowerPCTargetInfo.cpp
+  SparcAsmParser.cpp
+  SparcAsmBackend.cpp
+  SparcELFObjectWriter.cpp
+  SparcMCAsmInfo.cpp
+  SparcMCCodeEmitter.cpp
+  SparcMCExpr.cpp
+  SparcMCTargetDesc.cpp
+  SparcTargetInfo.cpp
+  SystemZAsmParser.cpp
+  SystemZMCAsmBackend.cpp
+  SystemZMCAsmInfo.cpp
+  SystemZMCCodeEmitter.cpp
+  SystemZMCObjectWriter.cpp
+  SystemZMCTargetDesc.cpp
+  SystemZTargetInfo.cpp
+  X86AsmInstrumentation.cpp
+  X86AsmParser.cpp
+  X86AsmBackend.cpp
+  X86ELFObjectWriter.cpp
+  X86MCAsmInfo.cpp
+  X86MCCodeEmitter.cpp
+  X86MCTargetDesc.cpp
+  X86TargetInfo.cpp
+  ks.cpp
+  EVMMapping.cpp
+  regcomp.c
+  regerror.c
+  regexec.c
+  regfree.c
+  regstrlcpy.c
+  keystone.vcxproj -> C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\target\release\build\keystone-engine\cfa87cacfa298269\out\build\llvm\lib\Release\keystone.lib
+  Building Custom Rule C:/Users/Administrator/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/keystone-engine-0.1.0/keystone/suite/fuzz/CMakeLists.txt
+  Building Custom Rule C:/Users/Administrator/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/keystone-engine-0.1.0/keystone/suite/fuzz/CMakeLists.txt
+  Building Custom Rule C:/Users/Administrator/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/keystone-engine-0.1.0/keystone/suite/fuzz/CMakeLists.txt
+  Building Custom Rule C:/Users/Administrator/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/keystone-engine-0.1.0/keystone/suite/fuzz/CMakeLists.txt
+  Building Custom Rule C:/Users/Administrator/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/keystone-engine-0.1.0/keystone/suite/fuzz/CMakeLists.txt
+  Building Custom Rule C:/Users/Administrator/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/keystone-engine-0.1.0/keystone/suite/fuzz/CMakeLists.txt
+  Building Custom Rule C:/Users/Administrator/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/keystone-engine-0.1.0/keystone/suite/fuzz/CMakeLists.txt
+  Building Custom Rule C:/Users/Administrator/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/keystone-engine-0.1.0/keystone/suite/fuzz/CMakeLists.txt
+  Building Custom Rule C:/Users/Administrator/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/keystone-engine-0.1.0/keystone/suite/fuzz/CMakeLists.txt
+  Building Custom Rule C:/Users/Administrator/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/keystone-engine-0.1.0/keystone/suite/fuzz/CMakeLists.txt
+  Building Custom Rule C:/Users/Administrator/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/keystone-engine-0.1.0/keystone/suite/fuzz/CMakeLists.txt
+  Building Custom Rule C:/Users/Administrator/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/keystone-engine-0.1.0/keystone/suite/fuzz/CMakeLists.txt
+  Building Custom Rule C:/Users/Administrator/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/keystone-engine-0.1.0/keystone/suite/fuzz/CMakeLists.txt
+  Building Custom Rule C:/Users/Administrator/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/keystone-engine-0.1.0/keystone/suite/fuzz/CMakeLists.txt
+  Building Custom Rule C:/Users/Administrator/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/keystone-engine-0.1.0/keystone/suite/fuzz/CMakeLists.txt
+  Building Custom Rule C:/Users/Administrator/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/keystone-engine-0.1.0/keystone/suite/fuzz/CMakeLists.txt
+  onefile.c
+  fuzz_asm_arm_arm.c
+  onefile.c
+  Generating Code...
+  fuzz_asm_hex.c
+  onefile.c
+  onefile.c
+  onefile.c
+  onefile.c
+  onefile.c
+  onefile.c
+  onefile.c
+  onefile.c
+  onefile.c
+  fuzz_asm_mips64.c
+  onefile.c
+  fuzz_asm_arm_armv8be.c
+  fuzz_asm_mips64be.c
+  fuzz_asm_arm_armbe.c
+  fuzz_asm_arm_thumbv8be.c
+  fuzz_asm_ppc32be.c
+  fuzz_asm_evm.c
+  fuzz_asm_mips.c
+  onefile.c
+  fuzz_asm_armv8_arm.c
+  onefile.c
+  onefile.c
+  Generating Code...
+  fuzz_asm_arm_thumb.c
+  Generating Code...
+  Generating Code...
+  Building Custom Rule C:/Users/Administrator/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/keystone-engine-0.1.0/keystone/kstool/CMakeLists.txt
+  Generating Code...
+  fuzz_asm_arm_thumbbe.c
+  fuzz_asm_arm_thumbv8.c
+  Generating Code...
+  Generating Code...
+  Generating Code...
+  Generating Code...
+  Generating Code...
+  fuzz_asm_x86_32.c
+  Generating Code...
+  Generating Code...
+  Generating Code...
+  Building Custom Rule C:/Users/Administrator/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/keystone-engine-0.1.0/keystone/suite/fuzz/CMakeLists.txt
+  Generating Code...
+  Generating Code...
+     Creating library C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_arm_arm.lib and object C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_arm_arm.exp
+     Creating library C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_arm_armv8be.lib and object C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_arm_armv8be.exp
+     Creating library C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_hex.lib and object C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_hex.exp
+     Creating library C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_mips.lib and object C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_mips.exp
+     Creating library C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_evm.lib and object C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_evm.exp
+     Creating library C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_mips64be.lib and object C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_mips64be.exp
+     Creating library C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_ppc32be.lib and object C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_ppc32be.exp
+     Creating library C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_armv8_arm.lib and object C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_armv8_arm.exp
+  getopt.cpp
+  onefile.c
+     Creating library C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_mips64.lib and object C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_mips64.exp
+     Creating library C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_arm_armbe.lib and object C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_arm_armbe.exp
+  onefile.c
+     Creating library C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_arm_thumbv8be.lib and object C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_arm_thumbv8be.exp
+  fuzz_asm_x86_64.c
+  fuzz_asm_mipsbe.c
+     Creating library C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_arm_thumbbe.lib and object C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_arm_thumbbe.exp
+  kstool.cpp
+     Creating library C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_arm_thumbv8.lib and object C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_arm_thumbv8.exp
+  Generating Code...
+  Generating Code...
+  Generating Code...
+     Creating library C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_arm_thumb.lib and object C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_arm_thumb.exp
+     Creating library C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_x86_32.lib and object C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_x86_32.exp
+  fuzz_asm_hex.vcxproj -> C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\target\release\build\keystone-engine\cfa87cacfa298269\out\build\suite\fuzz\Release\fuzz_asm_hex.exe
+  fuzz_asm_mips64be.vcxproj -> C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\target\release\build\keystone-engine\cfa87cacfa298269\out\build\suite\fuzz\Release\fuzz_asm_mips64be.exe
+  fuzz_asm_mips64.vcxproj -> C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\target\release\build\keystone-engine\cfa87cacfa298269\out\build\suite\fuzz\Release\fuzz_asm_mips64.exe
+  fuzz_asm_mips.vcxproj -> C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\target\release\build\keystone-engine\cfa87cacfa298269\out\build\suite\fuzz\Release\fuzz_asm_mips.exe
+  fuzz_asm_arm_arm.vcxproj -> C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\target\release\build\keystone-engine\cfa87cacfa298269\out\build\suite\fuzz\Release\fuzz_asm_arm_arm.exe
+  fuzz_asm_evm.vcxproj -> C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\target\release\build\keystone-engine\cfa87cacfa298269\out\build\suite\fuzz\Release\fuzz_asm_evm.exe
+  fuzz_asm_armv8_arm.vcxproj -> C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\target\release\build\keystone-engine\cfa87cacfa298269\out\build\suite\fuzz\Release\fuzz_asm_armv8_arm.exe
+  fuzz_asm_arm_armv8be.vcxproj -> C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\target\release\build\keystone-engine\cfa87cacfa298269\out\build\suite\fuzz\Release\fuzz_asm_arm_armv8be.exe
+  fuzz_asm_ppc32be.vcxproj -> C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\target\release\build\keystone-engine\cfa87cacfa298269\out\build\suite\fuzz\Release\fuzz_asm_ppc32be.exe
+  fuzz_asm_arm_armbe.vcxproj -> C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\target\release\build\keystone-engine\cfa87cacfa298269\out\build\suite\fuzz\Release\fuzz_asm_arm_armbe.exe
+  fuzz_asm_arm_thumbv8be.vcxproj -> C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\target\release\build\keystone-engine\cfa87cacfa298269\out\build\suite\fuzz\Release\fuzz_asm_arm_thumbv8be.exe
+  fuzz_asm_arm_thumbbe.vcxproj -> C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\target\release\build\keystone-engine\cfa87cacfa298269\out\build\suite\fuzz\Release\fuzz_asm_arm_thumbbe.exe
+     Creating library C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_mipsbe.lib and object C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_mipsbe.exp
+  fuzz_asm_arm_thumbv8.vcxproj -> C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\target\release\build\keystone-engine\cfa87cacfa298269\out\build\suite\fuzz\Release\fuzz_asm_arm_thumbv8.exe
+  fuzz_asm_x86_32.vcxproj -> C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\target\release\build\keystone-engine\cfa87cacfa298269\out\build\suite\fuzz\Release\fuzz_asm_x86_32.exe
+  fuzz_asm_arm_thumb.vcxproj -> C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\target\release\build\keystone-engine\cfa87cacfa298269\out\build\suite\fuzz\Release\fuzz_asm_arm_thumb.exe
+  fuzz_asm_mipsbe.vcxproj -> C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\target\release\build\keystone-engine\cfa87cacfa298269\out\build\suite\fuzz\Release\fuzz_asm_mipsbe.exe
+     Creating library C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_x86_64.lib and object C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_x86_64.exp
+     Creating library C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/kstool/Release/kstool.lib and object C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/kstool/Release/kstool.exp
+  fuzz_asm_x86_64.vcxproj -> C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\target\release\build\keystone-engine\cfa87cacfa298269\out\build\suite\fuzz\Release\fuzz_asm_x86_64.exe
+  kstool.vcxproj -> C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\target\release\build\keystone-engine\cfa87cacfa298269\out\build\kstool\Release\kstool.exe
+  Building Custom Rule C:/Users/Administrator/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/keystone-engine-0.1.0/keystone/suite/fuzz/CMakeLists.txt
+  onefile.c
+  Building Custom Rule C:/Users/Administrator/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/keystone-engine-0.1.0/keystone/suite/fuzz/CMakeLists.txt
+  fuzz_asm_x86_16.c
+  Generating Code...
+  onefile.c
+  Building Custom Rule C:/Users/Administrator/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/keystone-engine-0.1.0/keystone/suite/fuzz/CMakeLists.txt
+  fuzz_asm_systemz.c
+  Generating Code...
+  onefile.c
+  fuzz_asm_sparcbe.c
+  Generating Code...
+     Creating library C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_x86_16.lib and object C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_x86_16.exp
+  fuzz_asm_x86_16.vcxproj -> C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\target\release\build\keystone-engine\cfa87cacfa298269\out\build\suite\fuzz\Release\fuzz_asm_x86_16.exe
+     Creating library C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_sparcbe.lib and object C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_sparcbe.exp
+  fuzz_asm_sparcbe.vcxproj -> C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\target\release\build\keystone-engine\cfa87cacfa298269\out\build\suite\fuzz\Release\fuzz_asm_sparcbe.exe
+     Creating library C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_systemz.lib and object C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_systemz.exp
+  fuzz_asm_systemz.vcxproj -> C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\target\release\build\keystone-engine\cfa87cacfa298269\out\build\suite\fuzz\Release\fuzz_asm_systemz.exe
+  Building Custom Rule C:/Users/Administrator/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/keystone-engine-0.1.0/keystone/suite/fuzz/CMakeLists.txt
+  onefile.c
+  Building Custom Rule C:/Users/Administrator/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/keystone-engine-0.1.0/keystone/suite/fuzz/CMakeLists.txt
+  fuzz_asm_sparc64be.c
+  Generating Code...
+  onefile.c
+  Building Custom Rule C:/Users/Administrator/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/keystone-engine-0.1.0/keystone/suite/fuzz/CMakeLists.txt
+  fuzz_asm_sparc.c
+  Generating Code...
+  onefile.c
+  fuzz_asm_ppc64be.c
+  Generating Code...
+     Creating library C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_sparc64be.lib and object C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_sparc64be.exp
+  fuzz_asm_sparc64be.vcxproj -> C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\target\release\build\keystone-engine\cfa87cacfa298269\out\build\suite\fuzz\Release\fuzz_asm_sparc64be.exe
+     Creating library C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_ppc64be.lib and object C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_ppc64be.exp
+  fuzz_asm_ppc64be.vcxproj -> C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\target\release\build\keystone-engine\cfa87cacfa298269\out\build\suite\fuzz\Release\fuzz_asm_ppc64be.exe
+     Creating library C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_sparc.lib and object C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_sparc.exp
+  fuzz_asm_sparc.vcxproj -> C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\target\release\build\keystone-engine\cfa87cacfa298269\out\build\suite\fuzz\Release\fuzz_asm_sparc.exe
+  Building Custom Rule C:/Users/Administrator/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/keystone-engine-0.1.0/keystone/suite/fuzz/CMakeLists.txt
+  onefile.c
+  Building Custom Rule C:/Users/Administrator/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/keystone-engine-0.1.0/keystone/suite/fuzz/CMakeLists.txt
+  fuzz_asm_ppc64.c
+  Generating Code...
+  onefile.c
+  fuzz_asm_arm64_arm.c
+  Generating Code...
+     Creating library C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_ppc64.lib and object C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_ppc64.exp
+  fuzz_asm_ppc64.vcxproj -> C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\target\release\build\keystone-engine\cfa87cacfa298269\out\build\suite\fuzz\Release\fuzz_asm_ppc64.exe
+     Creating library C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_arm64_arm.lib and object C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/build/suite/fuzz/Release/fuzz_asm_arm64_arm.exp
+  fuzz_asm_arm64_arm.vcxproj -> C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\target\release\build\keystone-engine\cfa87cacfa298269\out\build\suite\fuzz\Release\fuzz_asm_arm64_arm.exe
+  Building Custom Rule C:/Users/Administrator/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/keystone-engine-0.1.0/keystone/CMakeLists.txt
+  1>
+  -- Install configuration: "Release"
+  -- Installing: C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/lib/pkgconfig/keystone.pc
+  -- Installing: C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/include/keystone
+  -- Installing: C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/include/keystone/arm.h
+  -- Installing: C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/include/keystone/arm64.h
+  -- Installing: C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/include/keystone/evm.h
+  -- Installing: C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/include/keystone/hexagon.h
+  -- Installing: C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/include/keystone/keystone.h
+  -- Installing: C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/include/keystone/mips.h
+  -- Installing: C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/include/keystone/ppc.h
+  -- Installing: C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/include/keystone/sparc.h
+  -- Installing: C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/include/keystone/systemz.h
+  -- Installing: C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/include/keystone/x86.h
+  -- Installing: C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/lib/keystone.lib
+  -- Installing: C:/DBTBCompanionBuild/DBTB_Companion_v2.7.0/rust/target/release/build/keystone-engine/cfa87cacfa298269/out/bin/kstool.exe
+cargo:root=C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\target\release\build\keystone-engine/cfa87cacfa298269\out
+cargo:rustc-link-search=native=C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\target\release\build\keystone-engine/cfa87cacfa298269\out/lib
+cargo:rustc-link-lib=keystone
+cargo:rustc-link-lib=dylib=shell32

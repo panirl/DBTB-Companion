@@ -1,0 +1,9 @@
+C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\target\release\build\accesskit_winit/925ec4e51360a2ca\out\accesskit_winit-925ec4e51360a2ca.d: C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.22.4\src\lib.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.22.4\src\platform_impl\mod.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.22.4\src\platform_impl\windows.rs
+
+C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\target\release\build\accesskit_winit/925ec4e51360a2ca\out\libaccesskit_winit-925ec4e51360a2ca.rlib: C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.22.4\src\lib.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.22.4\src\platform_impl\mod.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.22.4\src\platform_impl\windows.rs
+
+C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\target\release\build\accesskit_winit/925ec4e51360a2ca\out\libaccesskit_winit-925ec4e51360a2ca.rmeta: C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.22.4\src\lib.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.22.4\src\platform_impl\mod.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.22.4\src\platform_impl\windows.rs
+
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.22.4\src\lib.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.22.4\src\platform_impl\mod.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.22.4\src\platform_impl\windows.rs:

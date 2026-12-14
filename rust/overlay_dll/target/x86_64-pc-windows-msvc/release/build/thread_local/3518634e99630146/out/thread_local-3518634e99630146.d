@@ -1,0 +1,9 @@
+C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\overlay_dll\target\x86_64-pc-windows-msvc\release\build\thread_local/3518634e99630146\out\thread_local-3518634e99630146.d: C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thread_local-1.1.10\src\lib.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thread_local-1.1.10\src\cached.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thread_local-1.1.10\src\thread_id.rs
+
+C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\overlay_dll\target\x86_64-pc-windows-msvc\release\build\thread_local/3518634e99630146\out\libthread_local-3518634e99630146.rlib: C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thread_local-1.1.10\src\lib.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thread_local-1.1.10\src\cached.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thread_local-1.1.10\src\thread_id.rs
+
+C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\overlay_dll\target\x86_64-pc-windows-msvc\release\build\thread_local/3518634e99630146\out\libthread_local-3518634e99630146.rmeta: C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thread_local-1.1.10\src\lib.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thread_local-1.1.10\src\cached.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thread_local-1.1.10\src\thread_id.rs
+
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thread_local-1.1.10\src\lib.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thread_local-1.1.10\src\cached.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thread_local-1.1.10\src\thread_id.rs:
