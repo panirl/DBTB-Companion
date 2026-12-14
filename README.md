@@ -51,7 +51,7 @@ All builds target Windows 10/11 x64. No precompiled Windows executable is includ
 
 The application restores installed code hooks on detach and during shutdown. Always close the companion (or press Detach) before closing the game when practical.
 
-## Install & updates (2.6.0)
+## Install & updates (2.7.0)
 
-- **Install:** run the installer (`DBTB_Companion_v<VER>_Setup.exe`, built with Inno Setup 6). It installs per-user into a folder you choose (default `%LOCALAPPDATA%\Programs\DBTB Companion`, no admin rights), offers a desktop shortcut, and the auto-updater can update it in place.
+- **Install:** run the installer (`DBTB_Companion_v2.7.0_Setup.exe`, built with Inno Setup 6). It installs per-user into a folder you choose (default `%LOCALAPPDATA%\Programs\DBTB Companion`, no admin rights), offers a desktop shortcut, and the auto-updater can update it in place.
 - **Update:** with *Check for updates on startup* ticked the companion checks the release feed and updates itself automatically (the portable zip is kept in the app folder's `releases\` subfolder).
