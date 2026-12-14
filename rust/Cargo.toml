@@ -1,0 +1,24 @@
+[package]
+name = "dbtb-companion"
+version = "2.7.0"
+edition = "2021"
+
+[lib]
+name = "dbtb_core"
+crate-type = ["rlib", "cdylib"]
+
+[[bin]]
+name = "dbtb-companion"
+path = "src/main.rs"
+
+[build-dependencies]
+winresource = "0.1"
+
+[dependencies]
+eframe = "0.29.1"
+rfd = "0.15.2"
+keystone_engine = { package = "keystone-engine", version = "0.1.0", features = ["build-from-src"] }
+sha1 = "0.10"
+sha2 = "0.10"
+# GitHub release feed + artifact download for the auto-updater (pure-rust TLS).
+ureq = { version = "2.10", default-features = false, features = ["tls"] }
