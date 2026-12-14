@@ -1,0 +1,20 @@
+[package]
+name = "dbtb-overlay-dll"
+version = "2.6.0"
+edition = "2021"
+description = "In-game Dear ImGui overlay for DBTB Companion, hooked through hudhook 0.9."
+
+# Standalone workspace on purpose: hudhook/imgui are Windows-only dependencies
+# and must never leak into the companion app's Linux-testable Cargo.lock.
+[workspace]
+
+[lib]
+name = "dbtb_overlay"
+crate-type = ["cdylib"]
+
+[dependencies]
+# Vendored copy of crates.io hudhook 0.9.3 with one patch: the pipeline skips
+# the engine render when the imgui frame produced no draw data, so an idle
+# overlay stops paying the D3D11 state backup/restore and render-target view
+# creation on every present. See hudhook-0.9.3/src/renderer/pipeline.rs.
+hudhook = { path = "hudhook-0.9.3", default-features = false, features = ["dx11"] }
