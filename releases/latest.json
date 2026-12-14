@@ -1,14 +1,14 @@
 ﻿{
-    "version":  "2.6.0",
-    "notes":  "DBTB Companion 2.6.0",
+    "version":  "2.6.1",
+    "notes":  "DBTB Companion 2.6.1",
     "files":  [
                   {
-                      "name":  "DBTB_Companion_v2.6.0_Portable.zip",
-                      "sha256":  "a24fd1b58344a0b414de8e150b157ba8e393fd5631ef3a891247441279253522"
+                      "name":  "DBTB_Companion_v2.6.1_Portable.zip",
+                      "sha256":  "28f13ff5c43fcd6cb8d12ed7dfde04ec8244dd8b2f83c9c9407ee8e17a514d2e"
                   },
                   {
-                      "name":  "DBTB_Companion_v2.6.0_Setup.exe",
-                      "sha256":  "80c6e03d90d9da88b264f6dfbdf7e4a97c74aba3ec8abbec39888b60e4dd6dc4"
+                      "name":  "DBTB_Companion_v2.6.1_Setup.exe",
+                      "sha256":  "6c19710e49fa9dd23eb3b7dd0e59131d99dd97a1cf0d5c6fdd0e3b42db7e84e0"
                   }
               ]
 }
