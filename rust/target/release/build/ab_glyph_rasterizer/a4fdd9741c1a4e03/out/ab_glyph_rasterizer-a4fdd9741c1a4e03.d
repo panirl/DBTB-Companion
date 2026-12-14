@@ -1,9 +1,0 @@
-C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\target\release\build\ab_glyph_rasterizer/a4fdd9741c1a4e03\out\ab_glyph_rasterizer-a4fdd9741c1a4e03.d: C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ab_glyph_rasterizer-0.1.10\src\lib.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ab_glyph_rasterizer-0.1.10\src\geometry.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ab_glyph_rasterizer-0.1.10\src\raster.rs
-
-C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\target\release\build\ab_glyph_rasterizer/a4fdd9741c1a4e03\out\libab_glyph_rasterizer-a4fdd9741c1a4e03.rlib: C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ab_glyph_rasterizer-0.1.10\src\lib.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ab_glyph_rasterizer-0.1.10\src\geometry.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ab_glyph_rasterizer-0.1.10\src\raster.rs
-
-C:\DBTBCompanionBuild\DBTB_Companion_v2.7.0\rust\target\release\build\ab_glyph_rasterizer/a4fdd9741c1a4e03\out\libab_glyph_rasterizer-a4fdd9741c1a4e03.rmeta: C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ab_glyph_rasterizer-0.1.10\src\lib.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ab_glyph_rasterizer-0.1.10\src\geometry.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ab_glyph_rasterizer-0.1.10\src\raster.rs
-
-C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ab_glyph_rasterizer-0.1.10\src\lib.rs:
-C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ab_glyph_rasterizer-0.1.10\src\geometry.rs:
-C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ab_glyph_rasterizer-0.1.10\src\raster.rs:
