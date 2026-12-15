@@ -1,4 +1,8 @@
-# DBTB Companion 2.7.0
+<p align="left">
+  <img width="128" height="128" alt="appicon" src="https://github.com/user-attachments/assets/796c7cef-890b-4492-856f-dc857b7fbffa" /> 
+</p> 
+
+## DBTB Companion 2.7.0
 
 A Windows x64 desktop companion for Dragon Ball: The Breakers, coded in Rust, reconstructed from the supplied `DBTB-Improvements-1.2.0-xFPSUltrawide.CT` table and the earlier Python conversion. It enables region selection, setting FPS cap to 120/240 controls, queueing up Raider in a premade complete with a hudhook-based in-game overlay panel.
 
