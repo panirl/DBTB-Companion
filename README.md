@@ -52,7 +52,7 @@ All builds target Windows 10/11 x64. No precompiled Windows executable is includ
 
 ## First run
 
-1. Launch DBTB Companion (a compact, non-resizable window). Browse to `DRAGON BALL THE BREAKERS/bin/DRAGON BALL THE BREAKERS.exe` once; the path is saved.
+1. Launch DBTB Companion. Browse to `DRAGON BALL THE BREAKERS/bin/DRAGON BALL THE BREAKERS.exe` once; the path is saved.
 2. In the **Compatibility files** group, click **Check**, then **Apply…** while the game is fully closed.
 3. Start the game and wait for the main menu, then click **Attach**.
 4. Select a region and click **Apply IP** (the region lock turns on with it); click **Undo region** to return to your own region ("Unchanged Region").
