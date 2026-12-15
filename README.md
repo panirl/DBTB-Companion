@@ -2,6 +2,8 @@
 
 A Windows x64 desktop companion for Dragon Ball: The Breakers, coded in Rust, reconstructed from the supplied `DBTB-Improvements-1.2.0-xFPSUltrawide.CT` table and the earlier Python conversion. It enables region selection, setting FPS cap to 120/240 controls, queueing up Raider in a premade complete with a hudhook-based in-game overlay panel.
 
+<img width="858" height="570" alt="image" src="https://github.com/user-attachments/assets/52948d20-fb75-49e6-ba3d-2d7a28dfa284" />
+
 ## Features
 
 - **Compatibility files:** mandatory to run this app, files are: `start_game.exe` + `EOSSDK-Win64-Shipping.dll` replacement with verified backups and one-click restoration; the **Check** button is a read-only inspection of the two files on disk and always works while a game executable is selected. 
@@ -12,6 +14,10 @@ A Windows x64 desktop companion for Dragon Ball: The Breakers, coded in Rust, re
 - **Install & auto-update (new in 2.4.0):** a new *Install & updates* group. *Check for updates on startup* 
 - **Premade Raider patch:** will allow you to queue Raider while being part of a premade, changing this setting can be done ingame although it will require you to leave the current lobby you're in and join again to apply the change.
 - **Settings:** remembers the selected game executable and UI preferences.
+
+<img width="304" height="109" alt="image" src="https://github.com/user-attachments/assets/2315c764-aa11-49a3-b94e-2bc9773e6b09" />
+
+<img width="432" height="391" alt="image" src="https://github.com/user-attachments/assets/7553effc-a474-4990-bd3a-060191d216ed" />
 
 ## Important technical notes
 
